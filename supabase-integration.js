@@ -70,6 +70,7 @@
       <button type="button" class="hm-auth-recovery" id="hmAuthRecovery">Esqueci minha senha</button>
       <button type="button" class="hm-auth-switch" id="hmAuthSwitch">Ainda não tem conta? Fazer cadastro</button>
       <button type="button" class="hm-auth-switch" id="hmAuthLogout" hidden>Sair da conta e entrar com outro acesso</button>
+      <p><a href="/privacidade.html">Privacidade</a> · <a href="/termos.html">Regras de uso</a> · <a href="/suporte.html">Suporte</a> · <a href="/excluir-conta.html">Excluir conta e dados</a></p>
       <div class="hm-auth-message" id="hmAuthMessage" role="status" aria-live="polite"></div>
     </section>`;
   document.body.appendChild(overlay);

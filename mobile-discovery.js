@@ -16,6 +16,9 @@
         <button class="hm-mobile-menu-option" type="button" id="hmMenuListings" hidden><span aria-hidden="true">＋</span>Cadastrar e gerenciar anúncios</button>
         <button class="hm-mobile-menu-option" type="button" id="hmMenuAdmin" hidden><span aria-hidden="true">⚙</span>ADM Master</button>
         <button class="hm-mobile-menu-option" type="button" id="hmMenuHelp"><span aria-hidden="true">?</span>Ajuda e tutorial</button>
+        <a class="hm-mobile-menu-option" href="/suporte.html">Suporte e denúncias</a>
+        <a class="hm-mobile-menu-option" href="/privacidade.html">Privacidade</a>
+        <a class="hm-mobile-menu-option" href="/excluir-conta.html">Excluir conta e dados</a>
         <button class="hm-mobile-menu-option" type="button" id="hmMenuLogout" hidden><span aria-hidden="true">↪</span>Sair da conta</button>
       </div>
       <p class="hm-mobile-menu-note">No Catira.com, deslize para a direita para salvar ou para a esquerda para passar. Toque na foto para ver outras imagens.</p>

@@ -1,0 +1,31 @@
+{
+  "packageId": "com.catira.app",
+  "host": "catiracom.vercel.app",
+  "name": "Catira.com",
+  "launcherName": "Catira.com",
+  "display": "standalone",
+  "themeColor": "#181818",
+  "navigationColor": "#181818",
+  "backgroundColor": "#181818",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://catiracom.vercel.app/assets/android-icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "catira-upload.keystore",
+    "alias": "catira-upload"
+  },
+  "appVersion": "1.0.0",
+  "appVersionCode": 1,
+  "minSdkVersion": 24,
+  "orientation": "default",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "enableSiteSettingsShortcut": true,
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "generatorApp": "bubblewrap-cli"
+}

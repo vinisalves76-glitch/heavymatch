@@ -1,0 +1,36 @@
+name: Android preview bundle
+on:
+  push:
+    branches: [feat/google-play-preparation-20261213]
+    paths: ['android/**', '.github/workflows/android-preview.yml']
+  pull_request:
+    branches: [main]
+    paths: ['android/**', '.github/workflows/android-preview.yml']
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Require the preinstalled Android SDK
+        run: |
+          test -n "$ANDROID_HOME"
+          test -f "$ANDROID_HOME/platforms/android-36/android.jar"
+          test -d "$ANDROID_HOME/build-tools/35.0.0"
+      - name: Compile unsigned review artifacts
+        working-directory: android
+        run: ./gradlew --no-daemon -Pandroid.builder.sdkDownload=false :app:bundleRelease :app:assembleRelease
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catira-android-unsigned-preview
+          retention-days: 14
+          if-no-files-found: error
+          path: |
+            android/app/build/outputs/bundle/release/*.aab
+            android/app/build/outputs/apk/release/*unsigned.apk
