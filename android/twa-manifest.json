@@ -19,7 +19,12 @@
   "appVersionCode": 1,
   "minSdkVersion": 24,
   "orientation": "default",
-  "fingerprints": [],
+  "fingerprints": [
+    {
+      "name": "Google Play app signing",
+      "value": "99:60:18:4F:16:85:DD:BF:2C:A9:25:3D:48:6B:87:22:1E:BF:B1:5E:75:D8:C7:92:D8:1A:22:A2:CB:F8:89:88"
+    }
+  ],
   "additionalTrustedOrigins": [],
   "enableSiteSettingsShortcut": true,
   "fallbackType": "customtabs",

@@ -2,7 +2,15 @@
 
 ## Situação
 
-Conta pessoal regularizada: identidade aprovada em 26/11 e telefone confirmado em 13/12. Play Console informa ausência de problemas na conta. Nenhum aplicativo havia sido criado. Formulário preparado: **Catira.com**, português Brasil, app, gratuito, pacote **com.catira.app** disponível. Não foram aceitos os termos nem enviadas declarações ou uma versão.
+Conta pessoal regularizada: identidade aprovada em 26/11 e telefone confirmado em 13/12. Cadastro Catira.com criado em 13/12, pacote **com.catira.app**, gratuito, português Brasil, app ID `4975541780563865073`. O responsável autorizou a publicação e os aceites exigidos no formulário. Não há acesso à produção pública, que depende do teste fechado.
+
+A versão **1.0.0 (código 1)** foi assinada, enviada e aceita pela Play com target API 36. Publicada em **teste interno** em 13/12/2026, 20:12 (Brasília), status **Ativo / Disponível para testadores internos**, sem avisos de validação na confirmação final. A lista interna tem apenas `vinisalves76@gmail.com`. Link: https://play.google.com/apps/internaltest/4701462730625974659. A Play exibe temporariamente o nome `com.catira.app (unreviewed)` até concluir a configuração e revisão; o nome cadastrado permanece Catira.com.
+
+O usuário pediu deixar a lista de 12 testadores para depois. Não cadastrar terceiros nem iniciar teste fechado sem participantes reais. Teste interno não conta como o teste fechado de 14 dias.
+
+O backup privado da chave de upload foi entregue em arquivo privado ao responsável (fora do repositório). Nenhuma chave privada ou senha está no GitHub. O certificado de assinatura da Play foi lido na página keymanagement e incluído em `.well-known/assetlinks.json`: `99:60:18:4F:16:85:DD:BF:2C:A9:25:3D:48:6B:87:22:1E:BF:B1:5E:75:D8:C7:92:D8:1A:22:A2:CB:F8:89:88`.
+
+SHA-256 do AAB assinado enviado: `8ee1ecc93da24fba7b183b5a0bb7f2ca555bc16f877836e94259d3bc40aa915b`.
 
 AAB e APK não assinados compilados com sucesso em [GitHub Actions](https://github.com/vinisalves76-glitch/heavymatch/actions/runs/49176074543), sem instalar SDK nem aceitar licenças automaticamente. Artefato: `catira-android-unsigned-preview`, ID 16701544904. Não é versão pronta para upload/distribuição.
 
@@ -10,7 +18,7 @@ Preview Ready do commit `0a4205aa87b499b68b75003a7d2207b3e46b8a1e`: https://mach
 
 Sintaxe e links locais passaram. Suíte: 75 testes aprovados de 83; as mesmas 8 falhas ocorrem na main original `b2dba8a`, conferida em checkout separado. As falhas existentes precisam de revisão antes da liberação.
 
-A distribuição gratuita é uma proposta para confirmar: após publicação como gratuito, o Google não permite converter o download do mesmo app em pago. Isso é diferente de futuras funcionalidades pagas internas, que exigem análise própria.
+A distribuição gratuita foi confirmada pelo responsável: após publicação como gratuito, o Google não permite converter o download do mesmo app em pago. Isso é diferente de futuras funcionalidades pagas internas, que exigem análise própria.
 
 ## Ficha da loja proposta
 
@@ -58,9 +66,9 @@ Antes de apagar dados: verificar o titular, identificar registros associados e d
 
 ## Pendências antes de enviar para revisão
 
-1. Aprovação do cadastro gratuito e do pacote; aceite explícito dos termos de Play App Signing e declarações exigidas pelo formulário.
-2. Assinar o AAB já compilado, guardar a chave de upload fora do repositório e configurar Play App Signing. Se uma futura compilação exigir instalar SDK, obter antes o aceite da licença; o build desta preparação usou SDK pré-instalado.
-3. Conferir o certificado de assinatura da Play, gerar e publicar Digital Asset Links e validar abertura TWA no aparelho.
+1. Concluído: cadastro gratuito, pacote e aceites autorizados, AAB assinado e teste interno ativo.
+2. Concluído: assinatura com chave de upload protegida e Play App Signing. Se uma futura compilação exigir instalar SDK, obter antes o aceite da licença; o build desta preparação usou SDK pré-instalado.
+3. Certificado da Play conferido e arquivo Digital Asset Links gerado. Publicar via PR e conferir o endpoint, depois validar TWA no aparelho instalado pela Play.
 4. Revisar textos de privacidade/regras e procedimento de atendimento, testar Preview e aprovar publicação web.
 5. Completar moderação de conteúdo gerado por usuários: validar denúncias de anúncios/cargas/usuários e mecanismos de bloqueio aplicáveis, além de aceite das regras antes da publicação de conteúdo. A página de suporte preparada não substitui esses testes nem resolve sozinha todos esses fluxos.
 6. Validar login/cadastro/recuperação, câmera/galeria, vendedor, agenciador e ADM no Android. Fornecer acesso de revisão que permita testar áreas restritas, sem usar a conta administrativa pessoal.
