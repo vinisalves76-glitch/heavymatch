@@ -4,6 +4,12 @@
 
 Conta pessoal regularizada: identidade aprovada em 26/11 e telefone confirmado em 13/12. Play Console informa ausência de problemas na conta. Nenhum aplicativo havia sido criado. Formulário preparado: **Catira.com**, português Brasil, app, gratuito, pacote **com.catira.app** disponível. Não foram aceitos os termos nem enviadas declarações ou uma versão.
 
+AAB e APK não assinados compilados com sucesso em [GitHub Actions](https://github.com/vinisalves76-glitch/heavymatch/actions/runs/49176074543), sem instalar SDK nem aceitar licenças automaticamente. Artefato: `catira-android-unsigned-preview`, ID 16701544904. Não é versão pronta para upload/distribuição.
+
+Preview Ready do commit `0a4205aa87b499b68b75003a7d2207b3e46b8a1e`: https://machinematch-ciy9b14cx-vinicius-alves-projects-fdea38e8.vercel.app/. Conferidos no navegador: catálogo com 9 anúncios, abertura de login sem autenticar, links de privacidade e exclusão, navegação até o pedido de exclusão. Nenhum pedido foi enviado e nenhum dado foi apagado.
+
+Sintaxe e links locais passaram. Suíte: 75 testes aprovados de 83; as mesmas 8 falhas ocorrem na main original `b2dba8a`, conferida em checkout separado. As falhas existentes precisam de revisão antes da liberação.
+
 A distribuição gratuita é uma proposta para confirmar: após publicação como gratuito, o Google não permite converter o download do mesmo app em pago. Isso é diferente de futuras funcionalidades pagas internas, que exigem análise própria.
 
 ## Ficha da loja proposta
@@ -53,7 +59,7 @@ Antes de apagar dados: verificar o titular, identificar registros associados e d
 ## Pendências antes de enviar para revisão
 
 1. Aprovação do cadastro gratuito e do pacote; aceite explícito dos termos de Play App Signing e declarações exigidas pelo formulário.
-2. Aprovação da licença Android SDK antes da instalação/compilação. Build AAB assinado, guarda da chave de upload fora do repositório e Play App Signing.
+2. Assinar o AAB já compilado, guardar a chave de upload fora do repositório e configurar Play App Signing. Se uma futura compilação exigir instalar SDK, obter antes o aceite da licença; o build desta preparação usou SDK pré-instalado.
 3. Conferir o certificado de assinatura da Play, gerar e publicar Digital Asset Links e validar abertura TWA no aparelho.
 4. Revisar textos de privacidade/regras e procedimento de atendimento, testar Preview e aprovar publicação web.
 5. Completar moderação de conteúdo gerado por usuários: validar denúncias de anúncios/cargas/usuários e mecanismos de bloqueio aplicáveis, além de aceite das regras antes da publicação de conteúdo. A página de suporte preparada não substitui esses testes nem resolve sozinha todos esses fluxos.

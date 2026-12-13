@@ -1,7 +1,9 @@
 # Catira.com — preparação Android
 
 Projeto TWA gerado com `@bubblewrap/core` 1.28.1 a partir da marca existente.
-Status: **código gerado; AAB ainda não compilado/assinado e app ainda não cadastrado**.
+Status: **AAB e APK não assinados compilados com sucesso; app ainda não cadastrado**.
+
+Build verificado em [GitHub Actions #1](https://github.com/vinisalves76-glitch/heavymatch/actions/runs/49176074543), commit `0a4205aa87b499b68b75003a7d2207b3e46b8a1e`, usando JDK 17 e SDK 36 pré-instalado. [Artefato de revisão](https://github.com/vinisalves76-glitch/heavymatch/actions/runs/49176074543/artifacts/16701544904), expira em 27/12/2026. São arquivos não assinados e não prontos para distribuição.
 
 - Nome: Catira.com; identificador proposto: `com.catira.app` (disponibilidade conferida no Play Console em 13/12/2026, ainda não reservado).
 - Produção web usada: `https://catiracom.vercel.app/`, verificada no navegador com catálogo carregado. `www.catira.com` consta no Vercel; confirmar acesso e redirects antes de trocar a origem Android.
