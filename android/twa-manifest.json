@@ -1,0 +1,36 @@
+{
+  "packageId": "com.catira.app",
+  "host": "catiracom.vercel.app",
+  "name": "Catira.com",
+  "launcherName": "Catira.com",
+  "display": "standalone",
+  "themeColor": "#181818",
+  "navigationColor": "#181818",
+  "backgroundColor": "#181818",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://catiracom.vercel.app/assets/android-icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "catira-upload.keystore",
+    "alias": "catira-upload"
+  },
+  "appVersion": "1.0.0",
+  "appVersionCode": 1,
+  "minSdkVersion": 24,
+  "orientation": "default",
+  "fingerprints": [
+    {
+      "name": "Google Play app signing",
+      "value": "99:60:18:4F:16:85:DD:BF:2C:A9:25:3D:48:6B:87:22:1E:BF:B1:5E:75:D8:C7:92:D8:1A:22:A2:CB:F8:89:88"
+    }
+  ],
+  "additionalTrustedOrigins": [],
+  "enableSiteSettingsShortcut": true,
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "generatorApp": "bubblewrap-cli"
+}

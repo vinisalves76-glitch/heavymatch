@@ -287,3 +287,8 @@ No cabeçalho escuro, usar `assets/catiracom-icon-dark.png`: seta superior branc
 
 ### Correção da visibilidade do botão PWA
 O botão fica disponível no cabeçalho também antes do evento de instalação, inclusive no desktop. Sem prompt nativo, orienta a instalação pelo menu do navegador. A confirmação nativa fica registrada localmente para ocultar o botão após recarregar; uma nova oferta nativa limpa o registro (por exemplo, após desinstalação). Modo standalone sempre oculta. O iOS ainda não permite identificar com segurança uma instalação a partir de outra janela do navegador.
+
+
+## Preparação para Google Play — 13/12/2026
+
+Projeto Android TWA em `android/` (API 36) e documentação de cadastro/pendências em `docs/google-play/preparacao.md`. Páginas de privacidade, regras, suporte e solicitação manual de exclusão preparadas em branch; links no menu Conta, login e áreas de serviços/cargas. Sem alteração de produção, schema, permissões ou dados. O cadastro na Play depende de aceite explícito dos termos; build, assinatura, associação do domínio, moderação e testes reais ainda precisam ser concluídos antes de enviar para análise.
